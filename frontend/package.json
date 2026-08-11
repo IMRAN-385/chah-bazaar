@@ -1,0 +1,27 @@
+{
+  "name": "chah-bazaar-frontend",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Chah Bazaar — Rare Tea Auction House frontend (React + Vite + TypeScript + Tailwind) for the SCIC/EJP-13 backend",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.30.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.4",
+    "@types/react": "^18.3.11",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "tailwindcss": "^4.1.4",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11"
+  }
+}

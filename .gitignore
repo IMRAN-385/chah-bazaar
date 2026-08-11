@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Builds
+dist/
+build/
+
+# Environment (keep .env.example files)
+.env
+.env.local
+
+# Prisma
+server/prisma/generated/
+
+# Logs & caches
+*.log
+.cache/
+.vite/
+coverage/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

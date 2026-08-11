@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Environment files (keep .env.example committed)
+.env
+.env.local
+
+# Logs
+*.log
+npm-debug.log*
+
+# Prisma generated client
+prisma/generated/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

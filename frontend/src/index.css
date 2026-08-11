@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@theme {
+  /* warm chai palette */
+  --color-chai-50: #fbf7ef;
+  --color-chai-100: #f5ebd8;
+  --color-chai-200: #ead3ae;
+  --color-chai-300: #ddb67e;
+  --color-chai-400: #cf9654;
+  --color-chai-500: #c17a38;
+  --color-chai-600: #a5602d;
+  --color-chai-700: #864a28;
+  --color-chai-800: #6e3d26;
+  --color-chai-900: #5b3322;
+  --color-chai-950: #351a11;
+
+  /* hill-green accent */
+  --color-leaf-50: #f2f7f3;
+  --color-leaf-100: #d9ecdd;
+  --color-leaf-200: #b5d8bd;
+  --color-leaf-300: #8abd97;
+  --color-leaf-400: #669d74;
+  --color-leaf-500: #4a8159;
+  --color-leaf-600: #3a6848;
+  --color-leaf-700: #31533c;
+  --color-leaf-800: #294433;
+  --color-leaf-900: #16281c;
+
+  --font-display: Georgia, "Times New Roman", "Noto Serif", serif;
+}
+
+@keyframes toast-in {
+  from {
+    opacity: 0;
+    transform: translateY(-8px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-toast-in {
+  animation: toast-in 0.25s ease-out both;
+}
+
+body {
+  background-color: #faf5ec;
+  color: #292524;
+  -webkit-font-smoothing: antialiased;
+}
