@@ -1,4 +1,4 @@
-# SCIC/EJP-13 — Frontend Integration Guide
+# Frontend Integration Guide
 
 This backend is built to be consumed by the frontend application end-to-end. Below is a complete, copy-paste-ready integration kit.
 
