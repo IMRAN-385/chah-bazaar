@@ -1,4 +1,4 @@
-# SCIC/EJP-13 — Chah Bazaar 🍵 (Full-Stack Project)
+# Chah Bazaar 🍵 (Full-Stack Project)
 
 > **An uncommon full-stack project:** a *Rare Tea Auction House* — limited micro-lots of single-estate tea from the hills of Sylhet & Chattogram, sold lot-by-lot until the harvest runs out.
 
