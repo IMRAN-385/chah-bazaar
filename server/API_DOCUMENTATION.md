@@ -1,4 +1,4 @@
-# SCIC/EJP-13 — API Documentation
+# API Documentation
 
 **Base URL:** `http://localhost:5000/api` _(or your live deploy URL)_
 
